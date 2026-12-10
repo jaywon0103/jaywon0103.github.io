@@ -1,14 +1,46 @@
-title: 이재원의 보안 기록
-description: 버그바운티, CTF, 그리고 공부하며 확인한 내용을 기록합니다.
-url: "https://jaywon0103.github.io"
-baseurl: ""
-lang: ko
+theme: jekyll-theme-chirpy
+lang: ko-KR
 timezone: Asia/Seoul
-permalink: /posts/:title/
-markdown: kramdown
-exclude:
-  - README.md
-  - DESIGN.md
-  - Gemfile
-  - Gemfile.lock
-  - bin
+title: 이재원의 보안 기록
+tagline: 버그바운티 · CTF · 공부 기록
+description: 버그바운티, CTF, 그리고 공부하며 확인한 내용을 기록합니다.
+url: https://jaywon0103.github.io
+baseurl: ""
+github:
+  username: jaywon0103
+social:
+  name: 이재원
+  links:
+    - https://github.com/jaywon0103
+toc: true
+pwa:
+  enabled: false
+paginate: 10
+collections:
+  tabs:
+    output: true
+    sort_by: order
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      toc: true
+      permalink: /posts/:title/
+  - scope:
+      path: ""
+      type: tabs
+    values:
+      layout: page
+      permalink: /:title/
+sass:
+  style: compressed
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts:
+    category: category
+    tag: tag
+  permalinks:
+    tag: /tags/:name/
+    category: /categories/:name/

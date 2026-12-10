@@ -2,7 +2,8 @@
 layout: post
 title: "제목을 입력하세요"
 description: "목록에 표시할 한 문장 요약"
-category: ctf # ctf, bug-bounty, study 중 하나
+categories: [CTF] # 버그바운티, CTF, 공부 기록 중 하나
+tags: []
 ---
 
 ## 개요
