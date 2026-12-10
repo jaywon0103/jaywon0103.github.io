@@ -1,0 +1,19 @@
+{% assign category_posts = site.posts | where: 'category', page.category_key %}
+<section class="shell category-page">
+  <a class="back-link" href="{{ '/' | relative_url }}">← 전체 기록</a>
+  <div class="section-heading category-heading">
+    <div><p class="eyebrow">ARCHIVE / {{ page.category_key | upcase }}</p><h1>{{ page.title | escape }}</h1></div>
+    <span class="post-count">{{ category_posts.size }}개의 글</span>
+  </div>
+  {% if category_posts.size > 0 %}
+    {% for post in category_posts %}
+    <article class="post-row">
+      <div class="post-date"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y.%m.%d' }}</time></div>
+      <div class="post-main"><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2><p>{{ post.description | default: post.excerpt | strip_html | truncate: 110 | escape }}</p></div>
+      <span class="post-arrow" aria-hidden="true">↗</span>
+    </article>
+    {% endfor %}
+  {% else %}
+    <p class="empty-state">아직 공개된 글이 없습니다. 기록이 정리되면 이곳에 올라옵니다.</p>
+  {% endif %}
+</section>

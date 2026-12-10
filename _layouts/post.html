@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="shell article-page">
+  <a class="back-link" href="{{ '/' | relative_url }}">← 전체 기록</a>
+  <header class="article-header">
+    <div class="post-meta"><span>{% include category-label.html category=page.category %}</span><span aria-hidden="true">·</span><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y.%m.%d' }}</time></div>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="article-lead">{{ page.description | escape }}</p>{% endif %}
+  </header>
+  <div class="prose">{{ content }}</div>
+  <div class="article-end"><a href="{{ '/' | relative_url }}">다른 기록 보기 →</a></div>
+</article>

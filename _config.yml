@@ -1,0 +1,14 @@
+title: 이재원의 보안 기록
+description: 버그바운티, CTF, 그리고 공부하며 확인한 내용을 기록합니다.
+url: "https://jaywon0103.github.io"
+baseurl: ""
+lang: ko
+timezone: Asia/Seoul
+permalink: /posts/:title/
+markdown: kramdown
+exclude:
+  - README.md
+  - DESIGN.md
+  - Gemfile
+  - Gemfile.lock
+  - bin
