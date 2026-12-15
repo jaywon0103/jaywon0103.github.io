@@ -1,9 +1,9 @@
 theme: jekyll-theme-chirpy
 lang: ko-KR
 timezone: Asia/Seoul
-title: 이재원의 보안 기록
-tagline: 버그바운티 · CTF · 공부 기록
-description: 버그바운티, CTF, 그리고 공부하며 확인한 내용을 기록합니다.
+title: xwxn
+tagline: 버그바운티 · CTF 
+description: 그냥 별거 다씁니다.
 url: https://jaywon0103.github.io
 baseurl: ""
 github:
